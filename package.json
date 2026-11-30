@@ -1,0 +1,38 @@
+{
+  "name": "yc-safe-captable-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI & library for stacked YC Post-Money SAFE conversions (valuation cap, discount & pro-rata rights), iterative Series A Option Pool Shuffle solving, and exit liquidation waterfalls (1x/2x non-participating & participating preferred with caps).",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "yc-safe": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test test/run.test.js"
+  },
+  "keywords": [
+    "yc-safe",
+    "post-money-safe",
+    "cap-table",
+    "option-pool-shuffle",
+    "liquidation-waterfall",
+    "venture-capital",
+    "startup-finance",
+    "series-a",
+    "nodejs",
+    "cli"
+  ],
+  "author": "hanzili",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://capsheet.hanzilla.co",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanzili/yc-safe-captable-cli.git"
+  }
+}

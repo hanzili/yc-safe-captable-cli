@@ -1,0 +1,46 @@
+{
+  "roundName": "Series A",
+  "pricedRoundEnabled": true,
+  "preMoneyValuation": 24000000,
+  "newInvestment": 6000000,
+  "targetPostPoolPct": 10,
+  "poolShuffle": "pre_money",
+  "existingIssuedOptions": 400000,
+  "existingUnallocatedPool": 600000,
+  "founders": [
+    { "name": "Maya Lin", "role": "CEO", "shares": 5000000 },
+    { "name": "Devon Patel", "role": "CTO", "shares": 4000000 }
+  ],
+  "instruments": [
+    {
+      "id": "yc_preseed",
+      "name": "Pre-Seed Post-Money SAFE ($8M Cap)",
+      "type": "post_money_safe",
+      "investment": 800000,
+      "valuationCap": 8000000,
+      "discountPct": 0,
+      "proRataRight": true
+    },
+    {
+      "id": "seed_safe",
+      "name": "Seed Post-Money SAFE ($15M Cap / 20% Disc)",
+      "type": "post_money_safe",
+      "investment": 1500000,
+      "valuationCap": 15000000,
+      "discountPct": 20,
+      "proRataRight": true
+    },
+    {
+      "id": "bridge_note",
+      "name": "Bridge Convertible Note (6% Simple, 20% Disc)",
+      "type": "convertible_note",
+      "investment": 500000,
+      "valuationCap": 30000000,
+      "discountPct": 20,
+      "interestRatePct": 6,
+      "accruedMonths": 12,
+      "compounding": "simple",
+      "proRataRight": false
+    }
+  ]
+}

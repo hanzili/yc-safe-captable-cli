@@ -1,0 +1,34 @@
+{
+  "commonLabel": "Founders & Employees (Common)",
+  "exitValuations": [20000000, 60000000, 150000000],
+  "tranches": [
+    {
+      "id": "series_b",
+      "name": "Series B Preferred",
+      "seniority": 1,
+      "invested": 15000000,
+      "ownershipPct": 20,
+      "multiple": 2,
+      "participating": false
+    },
+    {
+      "id": "series_a",
+      "name": "Series A Preferred",
+      "seniority": 2,
+      "invested": 6000000,
+      "ownershipPct": 15,
+      "multiple": 1,
+      "participating": true,
+      "participationCapMultiple": 3
+    },
+    {
+      "id": "seed_pref",
+      "name": "Seed Preferred",
+      "seniority": 2,
+      "invested": 2000000,
+      "ownershipPct": 10,
+      "multiple": 1,
+      "participating": false
+    }
+  ]
+}
