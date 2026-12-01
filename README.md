@@ -2,8 +2,7 @@
 
 A zero-dependency Node.js CLI & ESM library (`yc-safe`) for startup founders, CFOs, and venture analysts to model **Stacked YC Post-Money SAFE Conversions** (valuation cap, discount, convertible note interest & pro-rata rights), an **Iterative Series A Option Pool Shuffle Solver** (converging exact target post-money unallocated ESOP %), and **Exit Liquidation Waterfalls** (1x/2x non-participating & participating preferred with participation caps, seniority tiers, and game-theoretic conversion equilibrium).
 
-> **Prefer an interactive browser-local cap table with dilution charts, 83(b)/QSBS tax, SaaS runway, and printable PDF/Excel exports with zero server uploads?**
-> Try **[CapSheet (`https://capsheet.hanzilla.co`)](https://capsheet.hanzilla.co)** — 100% browser-local startup cap table, YC SAFE, option pool shuffle & liquidation waterfall suite.
+> **Try it Free in Your Browser (100% Local, Zero Upload):** Model stacked YC Post-Money SAFEs, Series A option pool shuffle dilution, exit liquidation waterfalls, 83(b)/QSBS tax, and board-ready PDF/Excel exports with **zero cap table data uploaded** — a zero-subscription alternative to Carta & Pulley. Launch **[CapSheet (`https://capsheet.hanzilla.co`)](https://capsheet.hanzilla.co)** · [CapSheet vs Carta](https://capsheet.hanzilla.co/vs/carta)
 
 ## What It Models
 
