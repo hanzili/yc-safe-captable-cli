@@ -5,7 +5,7 @@ A zero-dependency Node.js CLI & ESM library (`yc-safe`) for startup founders, CF
 > **Try it Free in Your Browser (100% Local, Zero Upload):** Model stacked YC Post-Money SAFEs, Series A option pool shuffle dilution, exit liquidation waterfalls, 83(b)/QSBS tax, and board-ready PDF/Excel exports with **zero cap table data uploaded** — a zero-subscription alternative to Carta & Pulley. Launch **[CapSheet (`https://capsheet.hanzilla.co`)](https://capsheet.hanzilla.co)** · [CapSheet vs Carta](https://capsheet.hanzilla.co/vs/carta)
 
 > **Need Excel/PDF workpapers for your team?** This CLI is **100% free & MIT-licensed forever**.
-> For teammates wanting browser-local Excel/PDF exports (0 bytes uploaded): **[CapSheet Free Demo](https://capsheet.hanzilla.co)** · **[One-Time Pack ($29, 25 exports, No Subscription)](https://buy.stripe.com/3cIcN7b2hgiV16QfcTgQE0c)** · **[Firm Annual Unlimited ($279/yr, Stripe PDF Invoice)](https://buy.stripe.com/bJe4gB9Yd0jX8zi1m3gQE0d)**.
+> For teammates wanting browser-local Excel/PDF exports (0 bytes uploaded): **[CapSheet Free Demo](https://capsheet.hanzilla.co)** · **[Free 7-Day Firm Trial (No Card)](https://capsheet.hanzilla.co/?trial=1)** · **[One-Time Pack ($29, 25 exports, No Subscription)](https://buy.stripe.com/3cIcN7b2hgiV16QfcTgQE0c)** · **[Firm Annual Unlimited ($279/yr, Stripe PDF Invoice)](https://buy.stripe.com/bJe4gB9Yd0jX8zi1m3gQE0d)** · Use code **`FIRM20`** at checkout for **20% off**.
 
 ## What It Models
 
